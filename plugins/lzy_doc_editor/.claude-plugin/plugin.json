@@ -1,0 +1,8 @@
+{
+    "name": "lzy_doc_editor",
+    "description": "一套用于Agent操作ppt pptx xlsx docx pdf等外部文档的skills",
+    "version": "1.0.0",
+    "author": {
+        "name": "lzy19926"
+    }
+}

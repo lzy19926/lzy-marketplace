@@ -1,0 +1,8 @@
+{
+    "name": "lzy_agent_reducer",
+    "description": "一套Agent自我迭代的skills集合",
+    "version": "1.0.0",
+    "author": {
+        "name": "lzy19926"
+    }
+}

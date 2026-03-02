@@ -1,0 +1,37 @@
+{
+  "name": "lzy-marketplace",
+  "description": "一个面向 Agent 的插件市场项目，提供多种专业技能扩展能力",
+  "version": "1.0.0",
+  "owner": {
+    "name": "lzy19926"
+  },
+  "plugins": [
+    {
+      "name": "lzy_doc_editor",
+      "source": "./plugins/lzy_doc_editor",
+      "description": "一套用于 Agent 操作各种外部文档的技能集合",
+      "version": "1.0.0",
+      "author": {
+        "name": "lzy19926"
+      }
+    },
+    {
+      "name": "lzy_code_analyzer",
+      "source": "./plugins/lzy_code_analyzer",
+      "description": "用于前端代码架构分析的技能集合",
+      "version": "1.0.0",
+      "author": {
+        "name": "lzy19926"
+      }
+    },
+    {
+      "name": "lzy_agent_reducer",
+      "source": "./plugins/lzy_agent_reducer",
+      "description": "一套 Agent 自我迭代的技能集合",
+      "version": "1.0.0",
+      "author": {
+        "name": "lzy19926"
+      }
+    }
+  ]
+}
